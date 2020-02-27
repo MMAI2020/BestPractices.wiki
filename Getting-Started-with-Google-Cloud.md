@@ -26,7 +26,7 @@ sudo apt update
 sudo apt upgrade
 sudo apt install git
 ```
-If you're not familiar with git and GitHub, head over to the Getting Started page for that.
+If you're not familiar with git and GitHub, head over to the [Getting Started](https://github.com/MMAI2020/BestPractices/wiki/Git-and-VCS) page for that.
 
 You can then pull your project from GitHub and run your experiments.
 ```
