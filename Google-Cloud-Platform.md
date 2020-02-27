@@ -32,4 +32,16 @@ You can then pull your project from GitHub and run your experiments.
 ```
 git clone https://www.github.com/path-to-project/
 ```
+Then run your script as you would on a local machine.
+```
+python /project/my_great_script.py
+```
+## But Where's the Data?
+We haven't yet talked about where to store things when computing experiments on the cloud. One option, though not a recommended one, is to upload your data directly to the scratch drive of the VM. Alternatively, if your database is small enough, you could store it on GitHub so that it all comes together with the `git clone` operation. But if you can't train this model on your laptop, then chances are you've got a fair bit of data, so enter the next solution, [Cloud Storage Buckets](https://cloud.google.com/storage/docs/creating-buckets).
+
+A great workflow is to store your data in a Storage Bucket, provision a VM, pull your code from GitHub, run the experiments, store the results in your Storage Bucket and delete the VM. This way you're not paying for the cost of holding the disk space that's set aside for the VM. Storage Buckets cost about US$0.03/GB/month, depending on the location that it's provisioned in.
+
+A storage bucket is provisioned pretty much the same as the VM. Use the `Navigation Pane` to find `Storage` then `Browser`. This page will show all your buckets when you have them provisioned.
+
+To create a new bucket, click the `Create Bucket` button at the top of the screen. 
 
